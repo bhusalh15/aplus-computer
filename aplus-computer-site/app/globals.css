@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --background: #f3f6fb;
+  --foreground: #14243c;
+  --accent: #2864dc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.welcome-page {
+  display: grid;
+  min-height: 100vh;
+  min-height: 100svh;
+  place-items: center;
+  padding: clamp(1.25rem, 5vw, 4rem);
+  background:
+    radial-gradient(
+      circle at 12% 15%,
+      rgb(40 100 220 / 9%),
+      transparent 30rem
+    ),
+    radial-gradient(
+      circle at 88% 85%,
+      rgb(56 189 248 / 10%),
+      transparent 28rem
+    ),
+    var(--background);
+}
+
+.welcome-card {
+  width: min(100%, 52rem);
+  padding: clamp(3rem, 9vw, 6.5rem) clamp(1.5rem, 6vw, 4rem);
+  border: 1px solid rgb(20 36 60 / 8%);
+  border-radius: 2rem;
+  background: rgb(255 255 255 / 90%);
+  box-shadow: 0 2rem 5rem rgb(20 36 60 / 8%);
+  text-align: center;
+}
+
+.welcome-mark {
+  display: grid;
+  width: 4.5rem;
+  aspect-ratio: 1;
+  place-items: center;
+  margin: 0 auto 2rem;
+  border-radius: 1.3rem;
+  background: linear-gradient(145deg, #3979ef, #2053c6);
+  box-shadow: 0 0.75rem 1.5rem rgb(40 100 220 / 24%);
+  color: #fff;
+  font-size: 1.65rem;
+  font-weight: 800;
+  letter-spacing: -0.07em;
+}
+
+.welcome-eyebrow {
+  margin: 0 0 0.75rem;
+  color: #687891;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.welcome-card h1 {
+  margin: 0;
+  color: var(--foreground);
+  font-size: clamp(2.75rem, 8vw, 5rem);
+  font-weight: 750;
+  letter-spacing: -0.07em;
+  line-height: 1.05;
+}
+
+.welcome-description {
+  max-width: 32rem;
+  margin: 1.25rem auto 0;
+  color: #687891;
+  font-size: clamp(1rem, 2.5vw, 1.2rem);
+  line-height: 1.7;
+}
